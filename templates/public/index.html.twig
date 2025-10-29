@@ -1,0 +1,50 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Tirage au Sort - Résultats{% endblock %}
+
+{% block javascripts %}
+    {{ parent() }}
+    {{ importmap('public') }}
+{% endblock %}
+
+{% block body %}
+<div id="drawScreen" class="draw-screen">
+    <!-- Canvas pour les confettis -->
+    <canvas id="confettiCanvas"></canvas>
+    
+    <!-- Écran de chargement -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="spinner"></div>
+            <h1 class="mt-4">Tirage au Sort en Cours...</h1>
+            <p class="lead">Préparation de l'animation</p>
+        </div>
+    </div>
+
+    <!-- Conteneur principal de l'animation -->
+    <div id="mainContent" class="main-content" style="display: none;">
+        <div class="header">
+            <h1 class="title">🎯 Tirage au Sort 🎯</h1>
+            <div id="progressInfo" class="progress-info"></div>
+        </div>
+
+        <!-- Zone d'animation pour chaque lot -->
+        <div id="slotsContainer" class="slots-container"></div>
+
+        <!-- Bouton de démarrage -->
+        <div id="startSection" class="start-section">
+            <button id="btnStart" class="btn-start" data-api-url="{{ path('api_winners') }}">
+                <i class="bi bi-play-circle-fill"></i>
+                Démarrer le Tirage
+            </button>
+        </div>
+
+        <!-- Récapitulatif final -->
+        <div id="finalResults" class="final-results" style="display: none;">
+            <h2 class="final-title">🏆 Félicitations aux Gagnants ! 🏆</h2>
+            <div id="finalList" class="final-list"></div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

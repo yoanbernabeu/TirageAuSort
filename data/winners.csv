@@ -1,0 +1,13 @@
+# SEED=2025-10-29-11-40-07-0ff399bde07d5e68df3eab8fba4f24b5
+# PARTICIPANTS_CHECKSUM=a043bde3daaef2dcce64edf063b5dd169e964a7ad54be697c2bfd76256dad1f7
+# LOTS_CHECKSUM=22ddff58f6d9bdffde3debf33906fbfdea113c5f34178aca2867a4177554e804
+fullName,email,lotName
+"Christine Dubois",christine.dubois@example.com,"iPhone 15 Pro"
+"Sophie Lefebvre",sophie.lefebvre@example.com,"iPhone 15 Pro"
+"Marie Martin",marie.martin@example.com,"MacBook Air"
+"Jean Dupont",jean.dupont@example.com,"Bon d'achat 50€"
+"Pierre Durand",pierre.durand@example.com,"Bon d'achat 50€"
+"Thomas Bernard",thomas.bernard@example.com,"Bon d'achat 50€"
+"Michel Robert",michel.robert@example.com,"Casque Bluetooth"
+"Isabelle Petit",isabelle.petit@example.com,"Casque Bluetooth"
+"Nathalie Simon",nathalie.simon@example.com,"Tablette tactile"

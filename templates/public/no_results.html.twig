@@ -1,0 +1,39 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Tirage au Sort - Aucun Résultat{% endblock %}
+
+{% block body %}
+<div class="no-results-container">
+    <div class="content">
+        <i class="bi bi-hourglass-split display-1 mb-4"></i>
+        <h1>Tirage au Sort</h1>
+        <p class="lead">Le tirage n'a pas encore été effectué.</p>
+        <p class="text-muted">Revenez bientôt pour découvrir les résultats !</p>
+    </div>
+</div>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+    .no-results-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        text-align: center;
+    }
+    .content {
+        animation: fadeIn 1s ease-in;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+{% endblock %}
+
